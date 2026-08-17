@@ -1,0 +1,8 @@
+- [x] Update `CustomTextFeild.kt` with new colors and error handling
+- [x] Update `SignUpScreen.kt` and add `@Preview`
+- [x] Update `SignUpForm.kt` (colors and social icons placeholder)
+- [x] Update `LogInScreen.kt`
+- [x] Update `LogInForm.kt` (colors and social icons placeholder)
+- [x] Update `ForgotScreen.kt` (heading position and size)
+- [x] Update `ForgotForm.kt` (colors)
+- [x] Verify changes with build and previews

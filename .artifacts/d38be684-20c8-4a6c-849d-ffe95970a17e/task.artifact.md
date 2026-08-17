@@ -1,0 +1,3 @@
+- [x] Update `EcoMartDatabase.kt` to use the correct `Product` entity.
+- [x] Clean up `WishlistDao.kt` to use the correct `Product` entity consistently.
+- [x] Verify the fix by running a build.

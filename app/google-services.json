@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "362266972365",
+    "project_id": "vestora-30f59",
+    "storage_bucket": "vestora-30f59.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:362266972365:android:d4b79732ef35b165f69984",
+        "android_client_info": {
+          "package_name": "com.example.vestora"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "362266972365-tu08k892rsmcrvf390hcafp7o9sck2g8.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.vestora",
+            "certificate_hash": "19312b7f68479794f4ab9a1a90908b1a9ffa4287"
+          }
+        },
+        {
+          "client_id": "362266972365-gc9dua4iapupkip81ju19lc21957u15b.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDIDAee_16H7_Ad-WvtARd9LAxxzgL0htE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "362266972365-gc9dua4iapupkip81ju19lc21957u15b.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Vestora</string>
+    <string name="signUp">Sign Up</string>
+    <string name="resetPassword">Reset Password</string>
+    <string name="returnToLogIn">Return to login</string>
+    <string name="forgotPassword">Forgot Password</string>
+    <string name="homeScreen">Home Screen</string>
+    <string name="default_web_client_id">default_web_client_id</string>
+
+</resources>

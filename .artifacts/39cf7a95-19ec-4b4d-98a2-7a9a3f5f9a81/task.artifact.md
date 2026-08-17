@@ -1,0 +1,4 @@
+- [x] Annotate `ForgotViewModel` with `@HiltViewModel`
+- [x] Update `NavGraph.kt` to use `hiltViewModel()`
+- [x] Update `LogInForm.kt` to use `hiltViewModel()`
+- [x] Verify build and navigation

@@ -1,0 +1,6 @@
+- [x] Disable Gradle configuration cache in `gradle.properties`
+- [x] Delete corrupted `androidx.loader` cache folder
+- [x] Delete corrupted `play-services-auth-blockstore` cache folder
+- [x] Run Gradle Sync
+- [x] Verify build with `./gradlew :app:assembleDebug`
+- [x] Re-enable Gradle configuration cache

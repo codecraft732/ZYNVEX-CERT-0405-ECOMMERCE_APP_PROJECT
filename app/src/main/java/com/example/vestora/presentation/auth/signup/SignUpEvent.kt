@@ -1,0 +1,15 @@
+ package com.example.vestora.presentation.auth.signup
+
+ import com.example.vestora.presentation.auth.login.LogInEvent
+ import com.google.android.gms.auth.api.signin.GoogleSignInAccount
+
+ sealed interface SignUpEvent{
+
+    data class EmailChange(val email: String): SignUpEvent
+    data class PasswordChange(val password: String): SignUpEvent
+    data class RepeatPasswordChange(val repeatPassword: String) : SignUpEvent
+    object LogIn: SignUpEvent
+    object SignUp: SignUpEvent
+
+
+}

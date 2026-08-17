@@ -1,0 +1,7 @@
+- [x] Move `Color.kt` to the correct package
+    - [x] Read `app/src/main/res/drawable/Color.kt`
+    - [x] Write `app/src/main/java/com/example/vestora/ui/theme/Color.kt` with updated package
+    - [x] Delete `app/src/main/res/drawable/Color.kt`
+- [x] Update `Theme.kt` to use the moved colors
+- [x] Remove redundant `logo.png` from `ui/theme/`
+- [x] Verify build and project structure
