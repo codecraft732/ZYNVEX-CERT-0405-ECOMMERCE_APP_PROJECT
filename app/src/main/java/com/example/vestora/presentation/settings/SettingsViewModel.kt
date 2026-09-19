@@ -2,7 +2,7 @@ package com.example.vestora.presentation.settings
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
-import com.example.vestora.domain.model.UserProfile
+import com.example.vestora.data.remote.model.UserProfile
 import com.example.vestora.domain.repositories.UserSettingsRepository
 import com.google.firebase.auth.FirebaseAuth
 import dagger.hilt.android.lifecycle.HiltViewModel

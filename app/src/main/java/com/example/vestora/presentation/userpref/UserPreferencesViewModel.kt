@@ -3,7 +3,7 @@ package com.example.vestora.presentation.userpref
 import android.util.Log
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
-import com.example.vestora.domain.model.UserPreferencesState
+import com.example.vestora.data.remote.model.UserPreferencesState
 import com.example.vestora.domain.usecase.GetUserPreferencesUseCase
 import com.example.vestora.domain.usecase.SetUserPreferencesUseCase
 import dagger.hilt.android.lifecycle.HiltViewModel

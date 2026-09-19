@@ -44,6 +44,7 @@ import javax.inject.Singleton
 object DataModule {
     // it crestes firebase object and provide to hilt in (auth repo implementation )
     // parameter have variable we provide this provider to the vm through that var
+
     @Provides
     @Singleton
     fun provideFirebaseAuth(): FirebaseAuth {

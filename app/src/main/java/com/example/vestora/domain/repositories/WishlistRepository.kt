@@ -1,11 +1,12 @@
 package com.example.vestora.domain.repositories
 
 
+import com.example.vestora.data.remote.model.Product
 import kotlinx.coroutines.flow.Flow
 
 interface WishlistRepository {
-    fun getWishlistProducts(): Flow<List<com.example.vestora.domain.model.Product>>
-    suspend fun addToWishlist(product: com.example.vestora.domain.model.Product)
+    fun getWishlistProducts(): Flow<List<Product>>
+    suspend fun addToWishlist(product: Product)
     suspend fun removeFromWishlist(productId: Int)
     suspend fun isInWishlist(productId: Int): Boolean
     suspend fun clearWishlist()

@@ -2,8 +2,8 @@ package com.example.vestora.presentation.cart
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
-import com.example.vestora.domain.model.CartItem
-import com.example.vestora.domain.model.Product
+import com.example.vestora.data.remote.model.CartItem
+import com.example.vestora.data.remote.model.Product
 import com.example.vestora.domain.repositories.CartRepository
 import dagger.hilt.android.lifecycle.HiltViewModel
 import kotlinx.coroutines.flow.MutableStateFlow

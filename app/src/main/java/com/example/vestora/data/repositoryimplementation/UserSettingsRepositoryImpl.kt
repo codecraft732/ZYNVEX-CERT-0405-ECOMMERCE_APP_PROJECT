@@ -2,7 +2,7 @@ package com.example.vestora.data.repositoryimplementation
 
 import com.example.vestora.domain.util.Result
 import android.util.Log
-import com.example.vestora.domain.model.UserProfile
+import com.example.vestora.data.remote.model.UserProfile
 import com.example.vestora.domain.repositories.UserSettingsRepository
 import com.google.firebase.database.DataSnapshot
 import com.google.firebase.database.DatabaseError

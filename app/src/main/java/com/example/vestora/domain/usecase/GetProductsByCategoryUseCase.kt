@@ -1,6 +1,6 @@
 package com.example.vestora.domain.usecase
 
-import com.example.vestora.domain.model.Product
+import com.example.vestora.data.remote.model.Product
 import com.example.vestora.domain.repositories.ProductRepository
 import com.example.vestora.domain.util.Result
 import javax.inject.Inject

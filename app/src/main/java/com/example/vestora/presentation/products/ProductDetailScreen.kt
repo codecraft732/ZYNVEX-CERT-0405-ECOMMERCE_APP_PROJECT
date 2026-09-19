@@ -62,7 +62,7 @@ import kotlinx.coroutines.launch
 import androidx.compose.runtime.rememberCoroutineScope
 import android.widget.Toast
 import androidx.compose.material3.MaterialTheme
-import com.example.vestora.domain.model.Product
+import com.example.vestora.data.remote.model.Product
 import com.example.vestora.presentation.cart.CartViewModel
 
 @OptIn(ExperimentalMaterial3Api::class)
@@ -131,7 +131,7 @@ fun ProductDetailScreen(
                                     wishlistViewModel.removeFromWishlist(prod.id)
                                     isFavorite = false
                                 } else {
-                                    val wishlistProduct = com.example.vestora.domain.model.Product(
+                                    val wishlistProduct = Product(
                                         id = prod.id,
                                         title = prod.title,
                                         description = prod.description,

@@ -31,7 +31,7 @@ import coil3.request.*
 import com.example.vestora.R
 import com.example.vestora.presentation.products.ProductViewModel
 import com.example.vestora.domain.util.Result
-import com.example.vestora.domain.model.Product
+import com.example.vestora.data.remote.model.Product
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable

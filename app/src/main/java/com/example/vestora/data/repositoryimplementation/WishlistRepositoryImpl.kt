@@ -1,6 +1,6 @@
 package com.example.vestora.data.repositoryimplementation
 
-import com.example.vestora.domain.model.Product
+import com.example.vestora.data.remote.model.Product
 import com.example.vestora.data.local.dao.WishlistDao
 import com.example.vestora.domain.repositories.WishlistRepository
 import kotlinx.coroutines.flow.Flow
@@ -13,7 +13,7 @@ class WishlistRepositoryImpl(
         return wishlistDao.getAllWishlistItems()
     }
 
-    override suspend fun addToWishlist(product: com.example.vestora.domain.model.Product) {
+    override suspend fun addToWishlist(product: Product) {
         wishlistDao.insertWishlistItem(product)
     }
 

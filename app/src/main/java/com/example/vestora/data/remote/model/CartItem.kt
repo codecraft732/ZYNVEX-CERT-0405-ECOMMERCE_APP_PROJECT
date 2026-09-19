@@ -1,4 +1,4 @@
-package com.example.vestora.domain.model
+package com.example.vestora.data.remote.model
 
 
 import kotlinx.serialization.Serializable

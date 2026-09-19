@@ -1,24 +1,5 @@
 package com.example.vestora.presentation.auth
 
-import android.util.Log
-import com.example.vestora.domain.model.UserPreferencesState
-import com.example.vestora.domain.usecase.SetUserPreferencesUseCase
-import com.example.vestora.domain.usecase.SignupUseCase
-import com.example.vestora.domain.util.Result
-import kotlinx.coroutines.Dispatchers
-import kotlinx.coroutines.launch
-import androidx.lifecycle.ViewModel
-import androidx.lifecycle.viewModelScope
-import com.example.vestora.domain.usecase.GetUserPreferencesUseCase
-import com.example.vestora.domain.usecase.GoogleSignInUseCase
-import com.example.vestora.domain.usecase.LoginUseCase
-import com.google.android.gms.auth.api.signin.GoogleSignInAccount
-import dagger.hilt.android.lifecycle.HiltViewModel
-import kotlinx.coroutines.flow.MutableStateFlow
-import kotlinx.coroutines.flow.StateFlow
-import kotlinx.coroutines.flow.asStateFlow
-import javax.inject.Inject
-
 //@HiltViewModel
 //class AuthViewModel @Inject constructor(
 //    private val signupUseCase: SignupUseCase,

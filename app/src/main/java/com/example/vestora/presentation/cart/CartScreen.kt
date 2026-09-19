@@ -28,7 +28,7 @@ import coil3.compose.SubcomposeAsyncImage
 import coil3.request.ImageRequest
 import coil3.request.crossfade
 import com.example.vestora.R
-import com.example.vestora.domain.model.CartItem
+import com.example.vestora.data.remote.model.CartItem
 import com.example.vestora.presentation.navigation.Routes
 import kotlin.math.roundToInt
 

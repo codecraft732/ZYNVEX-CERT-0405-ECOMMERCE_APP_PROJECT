@@ -1,7 +1,7 @@
 package com.example.vestora.data.local.dao
 
 import androidx.room.*
-import com.example.vestora.domain.model.Product
+import com.example.vestora.data.remote.model.Product
 import kotlinx.coroutines.flow.Flow
 
 @Dao

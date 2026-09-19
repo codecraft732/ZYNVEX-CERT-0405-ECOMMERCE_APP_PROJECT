@@ -2,8 +2,8 @@ package com.example.vestora.data.repositoryimplementation
 
 import android.util.Log
 import com.example.vestora.data.remote.ProductApiService
-import com.example.vestora.domain.model.Product
-import com.example.vestora.domain.model.CategoryItem
+import com.example.vestora.data.remote.model.Product
+import com.example.vestora.data.remote.model.CategoryItem
 import com.example.vestora.domain.repositories.ProductRepository
 import com.example.vestora.domain.util.Result
 

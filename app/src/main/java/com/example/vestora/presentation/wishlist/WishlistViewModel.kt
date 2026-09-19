@@ -2,7 +2,7 @@ package com.example.vestora.presentation.wishlist
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
-import com.example.vestora.domain.model.Product
+import com.example.vestora.data.remote.model.Product
 import com.example.vestora.domain.repositories.WishlistRepository
 import dagger.hilt.android.lifecycle.HiltViewModel
 import kotlinx.coroutines.flow.MutableStateFlow

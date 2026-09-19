@@ -3,7 +3,7 @@ package com.example.vestora.presentation.products
 
 import android.content.Intent
 import androidx.compose.material3.Text
-import com.example.vestora.domain.model.Product
+import com.example.vestora.data.remote.model.Product
 import com.example.vestora.R
 import com.example.vestora.domain.util.Result
 import androidx.compose.foundation.ExperimentalFoundationApi
@@ -74,7 +74,6 @@ import androidx.compose.ui.text.style.TextDecoration
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
-import androidx.compose.ui.unit.sp
 import androidx.hilt.navigation.compose.hiltViewModel
 import androidx.navigation.NavHostController
 import coil3.compose.AsyncImage

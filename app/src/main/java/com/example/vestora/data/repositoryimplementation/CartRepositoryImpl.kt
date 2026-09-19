@@ -1,7 +1,8 @@
 package com.example.vestora.data.repositoryimplementation
 
 import com.example.vestora.data.local.CartDataStore
-import com.example.vestora.domain.model.CartItem
+import com.example.vestora.data.remote.model.CartItem
+import com.example.vestora.data.remote.model.Product
 import com.example.vestora.domain.repositories.CartRepository
 import kotlinx.coroutines.flow.Flow
 
@@ -15,7 +16,7 @@ class CartRepositoryImpl(
 
 
     override suspend fun addToCart(
-        product: com.example.vestora.domain.model.Product,
+        product: Product,
         quantity: Int
     ) {
         cartDataStore.addToCart(product, quantity)

@@ -1,7 +1,7 @@
 package com.example.vestora.domain.repositories
 
 
-import com.example.vestora.domain.model.UserProfile
+import com.example.vestora.data.remote.model.UserProfile
 import com.example.vestora.domain.util.Result
 import kotlinx.coroutines.flow.Flow
 

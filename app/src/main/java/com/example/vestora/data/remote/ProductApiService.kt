@@ -1,7 +1,7 @@
 package com.example.vestora.data.remote
 
-import com.example.vestora.domain.model.CategoryItem
-import com.example.vestora.domain.model.ProductResponse
+import com.example.vestora.data.remote.model.CategoryItem
+import com.example.vestora.data.remote.model.ProductResponse
 import io.ktor.client.HttpClient
 import io.ktor.client.call.body
 import io.ktor.client.request.get

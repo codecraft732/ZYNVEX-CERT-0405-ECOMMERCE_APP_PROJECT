@@ -1,4 +1,4 @@
-package com.example.vestora.domain.model
+package com.example.vestora.data.remote.model
 
 import androidx.room.Entity
 import androidx.room.PrimaryKey

@@ -1,8 +1,8 @@
 package com.example.vestora.domain.repositories
 
 
-import com.example.vestora.domain.model.CategoryItem
-import com.example.vestora.domain.model.Product
+import com.example.vestora.data.remote.model.CategoryItem
+import com.example.vestora.data.remote.model.Product
 import com.example.vestora.domain.util.Result
 
 

@@ -2,8 +2,8 @@ package com.example.vestora.presentation.products
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
-import com.example.vestora.domain.model.Product
-import com.example.vestora.domain.model.CategoryItem
+import com.example.vestora.data.remote.model.Product
+import com.example.vestora.data.remote.model.CategoryItem
 import com.example.vestora.domain.usecase.GetCategoriesUseCase
 import com.example.vestora.domain.usecase.GetProductsByCategoryUseCase
 import com.example.vestora.domain.usecase.GetProductsUseCase
